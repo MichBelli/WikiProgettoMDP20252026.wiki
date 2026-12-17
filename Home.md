@@ -1,12 +1,20 @@
-# 📘 Welcome to the MDP-MGC-2526 wiki!
+# 📘 Wiki del gioco MDPCrawl!
 
 ## 🧾 Descrizione
 
-Breve descrizione del progetto:
 
-* Tipologia di gioco di ruolo sviluppato
-* Ambientazione e idea principale
-* Obiettivo del progetto
+MDPCrawl è un gioco di ruolo in stile dungeon crawler.
+All'inizio del gioco si può scegliere la classe dell'eroe (Tra guerriero, mago e ladro) che si userà per tutto il resto della partita.
+Il gioco consiste nell'esplorare le diverse stanze del dungeon infinito salire di livello, potenziarsi e sopravvivere al più a lungo possibile.
+
+Caratteristiche del gioco:
+- In base alla classe scelta si inizia con attributi e caratteristiche differenti.
+
+
+L'obiettivo del progetto è lo sviluppo di un gioco con le caratteristiche descritte seguendo:
+- La metodologia di sviluppo AGILE;
+- La pratica di sviluppo TDD (Test-Driven Development).
+
 
 ---
 
@@ -43,8 +51,8 @@ cd <repo>
 
 * Linguaggio: Java 25
 * Build tool: Gradle
-* IDE consigliato: IntelliJ IDEA
-* Package richiesto: `it.unicam.cs.mpgc.rpg<matricola>`
+* IDE: IntelliJ IDEA
+* Package usato: `it.unicam.cs.mpgc.rpg129028`
 
 ---
 
