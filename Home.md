@@ -13,7 +13,8 @@ Caratteristiche del gioco:
 
 L'obiettivo del progetto è lo sviluppo di un gioco con le caratteristiche descritte seguendo:
 - La metodologia di sviluppo AGILE;
-- La pratica di sviluppo TDD (Test-Driven Development).
+- La pratica di sviluppo TDD (Test-Driven Development);
+- L'architettura di suddivisione logica dei compiti MVC.
 
 
 ---
