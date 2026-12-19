@@ -6,7 +6,7 @@ In questo progetto è stata utilizzata l'AI, in particolare Gemini, per i seguen
 * Revisione e correzione del codice;
 * Revisione e correzione del README e della Wiki.
 
-Concetti appresi:
+# Concetti appresi:
 * Chaining dei costruttori;
 * Alcuni comandi git utili.
 
