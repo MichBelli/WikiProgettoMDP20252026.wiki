@@ -12,7 +12,7 @@ Concetti appresi:
 **Chaning dei costruttori**
 Il chaining dei costruttori (constructor chaining) è una tecnica in cui un costruttore chiama un altro costruttore per riutilizzare il codice di inizializzazione ed evitare duplicazioni (Principio DRY: Don't Repeat Yourself).
 
-`
+```java
     //Costruttore usato per creare l'istanza di test
     public Eroe(String nome, Livello livello, Attributi attributi) {
 
@@ -42,4 +42,5 @@ Il chaining dei costruttori (constructor chaining) è una tecnica in cui un cost
     //Costruttore standard sfrutta il chaining dei costruttori
     public Eroe(String nome) {
         this(nome, new Livello(), new Attributi());
-    }`
+    }
+```
