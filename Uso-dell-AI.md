@@ -3,14 +3,14 @@ In questo progetto è stata utilizzata l'AI, in particolare Gemini, per i seguen
 * Comprendere e approfondire concetti teorici;
 * Chiarire errori di compilazione;
 * Suggerimenti sulla struttura del codice;
-* Revisione e correzione del codice,
+* Revisione e correzione del codice;
 * Revisione e correzione del README e della Wiki.
 
 Concetti appresi:
-* Chaining dei costruttori
-* 
+* Chaining dei costruttori;
+* Alcuni comandi git utili.
 
-### Chaining dei costruttori
+## Chaining dei costruttori
 Il **chaining dei costruttori** (**constructor chaining**) è una tecnica in cui un costruttore chiama un altro costruttore per riutilizzare il codice di inizializzazione ed evitare duplicazioni (Principio DRY: Don't Repeat Yourself).
 
 In pratica come possiamo vedere dal seguente esempio il secondo costruttore Eroe chiama il primo costruttore e fornisce i propri parametri così da sfruttare il codice di controllo e di assegnamento già presente nel primo costruttore.
@@ -47,3 +47,16 @@ In pratica come possiamo vedere dal seguente esempio il secondo costruttore Eroe
         this(nome, new Livello(), new Attributi()); // <--- QUI: Chaining
     }
 ```
+
+## Comandi git
+
+### git commit --amend
+Il comando **git commit --amend -m "Nuovo messaggio corretto"** serve a modificare l'ultimo commit effettuato.
+
+Git non "apre e ritocca" davvero il vecchio commit: ne crea uno completamente nuovo (con un nuovo hash/codice identificativo) che combina il contenuto dell'ultimo commit con le nuove modifiche che hai messo nell'area di staging (git add), e sostituisce il vecchio commit nella cronologia del tuo branch.
+
+Lavora solo sull'ultimo commit (HEAD): non può modificare commit più vecchi (per quelli serve git rebase -i).
+
+Attenzione ai commit già pushati: proprio perché sostituisce B con B' (due hash diversi), se avevi già fatto git push su un branch remoto, il push normale fallirà e dovrai usare git push --force-with-lease. È perfetto per sistemare errori sui propri branch o prima di condividere il lavoro, ma va evitato su branch usati contemporaneamente da più persone.
+
+
