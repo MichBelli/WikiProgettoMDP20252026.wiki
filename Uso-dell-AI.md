@@ -8,7 +8,7 @@ In questo progetto è stata utilizzata l'AI, in particolare Gemini, per i seguen
 
 # Concetti appresi:
 * Chaining dei costruttori;
-* Alcuni comandi git utili.
+* Alcuni comandi git utilizzati.
 
 ## Chaining dei costruttori
 Il **chaining dei costruttori** (**constructor chaining**) è una tecnica in cui un costruttore chiama un altro costruttore per riutilizzare il codice di inizializzazione ed evitare duplicazioni (Principio DRY: Don't Repeat Yourself).
