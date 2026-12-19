@@ -9,4 +9,4 @@ MDPCrawler ha diverse funzionalità:
 Ogni eroe ha a disposizione 3 scelte:
 * Attacco;
 * Blocca Attacco;
-° Riposo.
+* Riposo.
