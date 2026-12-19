@@ -42,6 +42,6 @@ Il chaining dei costruttori (constructor chaining) è una tecnica in cui un cost
 
     //Costruttore standard sfrutta il chaining dei costruttori
     public Eroe(String nome) {
-        this(nome, new Livello(), new Attributi());
+        **this(nome, new Livello(), new Attributi());**
     }
 ```
