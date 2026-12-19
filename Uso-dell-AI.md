@@ -1,10 +1,13 @@
-In questo progetto è stata utilizzata l'AI, in particolare Gemini, per i seguenti scopi:
+In questo progetto è stata utilizzata l'AI solamente Gemini, per i seguenti scopi:
 
 * Comprendere e approfondire concetti teorici;
 * Chiarire errori di compilazione;
 * Suggerimenti sulla struttura del codice;
 * Revisione e correzione del codice;
 * Revisione e correzione del README e della Wiki.
+
+Ogni utilizzo dell'AI è stato utilizzato solamente come supporto e non come sostituto, con una revisione manuale ad ogni utilizzo.
+
 
 # Concetti appresi:
 * Chaining dei costruttori;
