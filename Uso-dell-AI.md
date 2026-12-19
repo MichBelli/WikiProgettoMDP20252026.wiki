@@ -51,7 +51,7 @@ In pratica come possiamo vedere dal seguente esempio il secondo costruttore Eroe
 ## Comandi git
 
 ### git commit --amend
-Il comando **```git git commit --amend -m "Nuovo messaggio corretto" ```** serve a modificare l'ultimo commit effettuato.
+Il comando *`git commit --amend -m "Nuovo messaggio corretto"`* serve a modificare l'ultimo commit effettuato.
 
 Git non "apre e ritocca" davvero il vecchio commit: ne crea uno completamente nuovo (con un nuovo hash/codice identificativo) che combina il contenuto dell'ultimo commit con le nuove modifiche che hai messo nell'area di staging (git add), e sostituisce il vecchio commit nella cronologia del tuo branch.
 
