@@ -12,32 +12,34 @@ Concetti appresi:
 **Chaning dei costruttori**
 Il chaining dei costruttori (constructor chaining) è una tecnica in cui un costruttore chiama un altro costruttore per riutilizzare il codice di inizializzazione ed evitare duplicazioni (Principio DRY: Don't Repeat Yourself).
 
-`public Eroe(String nome, Livello livello, Attributi attributi) {`
 
-        `if(nome == null) {`
-            `throw new IllegalArgumentException("Il nome dell'eroe non può essere null!");`
-        `}`
-        `if(nome.isBlank()) { // Ritorna True se il nome contiene solo spazi`
-            `throw new IllegalArgumentException("Il nome dell'eroe non può essere vuoto!");`
-        `}`
-        `if (!nome.matches("[a-zA-ZÀ-ÿ\\s]+")) {`
-            `throw new IllegalArgumentException("Il nome può contenere solo lettere e spazi!");`
-        `}`
+   `//Costruttore usato per creare l'istanza di test
+    public Eroe(String nome, Livello livello, Attributi attributi) {
 
-        `if(livello == null) {`
-            `throw new IllegalArgumentException("Il livello non può essere null!");`
-        `}`
+        if(nome == null) {
+            throw new IllegalArgumentException("Il nome dell'eroe non può essere null!");
+        }
+        if(nome.isBlank()) { // Ritorna True se il nome contiene solo spazi
+            throw new IllegalArgumentException("Il nome dell'eroe non può essere vuoto!");
+        }
+        if (!nome.matches("[a-zA-ZÀ-ÿ\\s]+")) {
+            throw new IllegalArgumentException("Il nome può contenere solo lettere e spazi!");
+        }
 
-        `if(attributi == null) {`
-            `throw new IllegalArgumentException("Gli attributi non possono essere null!");`
-        `}`
+        if(livello == null) {
+            throw new IllegalArgumentException("Il livello non può essere null!");
+        }
 
-        `this.nome = nome;`
-        `this.livello = livello;`
-        `this.attributi = attributi;`
-    `}`
+        if(attributi == null) {
+            throw new IllegalArgumentException("Gli attributi non possono essere null!");
+        }
 
-    `//Costruttore standard`
-    `public Eroe(String nome) {`
-        `this(nome, new Livello(), new Attributi());`
-    `}`
+        this.nome = nome;
+        this.livello = livello;
+        this.attributi = attributi;
+    }
+
+    //Costruttore standard sfrutta il chaining dei costruttori
+    public Eroe(String nome) {
+        this(nome, new Livello(), new Attributi());
+    }`
