@@ -59,4 +59,7 @@ Lavora solo sull'ultimo commit (HEAD): non può modificare commit più vecchi (p
 
 Attenzione ai commit già pushati: proprio perché sostituisce B con B' (due hash diversi), se avevi già fatto git push su un branch remoto, il push normale fallirà e dovrai usare git push --force-with-lease. È perfetto per sistemare errori sui propri branch o prima di condividere il lavoro, ma va evitato su branch usati contemporaneamente da più persone.
 
+### git push --force-with-lease 
+Il comando *`git push --force-with-lease`* è la versione sicura di git push --force: sovrascrive la cronologia del branch remoto, ma solo se nessuno ha modificato quel branch nel frattempo.
+
 
