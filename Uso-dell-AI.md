@@ -66,7 +66,8 @@ Attenzione ai commit già pushati: proprio perché sostituisce B con B' (due has
 Il comando *`git push --force-with-lease`* è la versione sicura di git push --force: sovrascrive la cronologia del branch remoto, ma solo se nessuno ha modificato quel branch nel frattempo.
 
 ### git pull --rebase origin main
-
+Il comando *`git pull --rebase origin main`* dice a Git di scaricare prima le novità da GitHub senza toccare i tuoi file (git fetch), trovare l'ultimo commit che il tuo PC e il repository remoto hanno in comune e mette temporaneamente da parte i tuoi commit locali.
+A quel punto aggiorna il tuo branch locale per renderlo identico a quello su GitHub e, infine, riapplica i tuoi commit uno dopo l'altro in cima alla nuova versione: se le modifiche riguardano righe o file diversi, ottieni una cronologia lineare e pulita pronta per il git push; se invece hai modificato le stesse righe di uno stesso file, Git si mette in pausa per farti risolvere manualmente il conflitto prima di proseguire.
 
 
 
