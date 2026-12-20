@@ -11,6 +11,7 @@ Ogni utilizzo dell'AI è stato utilizzato solamente come supporto e non come sos
 
 # Concetti appresi:
 * Chaining dei costruttori;
+* Alcune annotations e concetti di test per JUnit;
 * Alcuni comandi git utilizzati.
 
 ## Chaining dei costruttori
@@ -42,6 +43,21 @@ Possiamo vedere dal seguente esempio come il secondo costruttore richiama il pri
     }
 ```
 
+
+## Annotations utili per JUnit
+
+```java
+        @ParameterizedTest
+        @ValueSource(strings = {"Giòcatore", "8iocatore", "Gioca Tore", "Gioc@tore", "", "   "})
+        @DisplayName("Se il nome non rispetta il formato genera un'eccezione")
+        void creazioneEroeConNomeNonValido(String nomeNonValido) {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub(nomeNonValido));
+        }
+```
+
+
+
+
 ## Comandi git
 
 ### git commit --amend
@@ -59,6 +75,7 @@ Il comando *`git push --force-with-lease`* è la versione sicura di git push --f
 ### git pull --rebase origin main
 Il comando *`git pull --rebase origin main`* dice a Git di scaricare prima le novità da GitHub senza toccare i tuoi file (git fetch), trovare l'ultimo commit che il tuo PC e il repository remoto hanno in comune e mette temporaneamente da parte i tuoi commit locali.
 A quel punto aggiorna il tuo branch locale per renderlo identico a quello su GitHub e, infine, riapplica i tuoi commit uno dopo l'altro in cima alla nuova versione: se le modifiche riguardano righe o file diversi, ottieni una cronologia lineare e pulita pronta per il git push; se invece hai modificato le stesse righe di uno stesso file, Git si mette in pausa per farti risolvere manualmente il conflitto prima di proseguire.
+
 
 
 
