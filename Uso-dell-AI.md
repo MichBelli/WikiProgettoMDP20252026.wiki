@@ -20,34 +20,24 @@ In pratica come possiamo vedere dal seguente esempio il secondo costruttore Eroe
 
 ```java
     //Costruttore usato per creare l'istanza di test
-    public Eroe(String nome, Livello livello, Attributi attributi) {
+    public ClasseEsempio(String nome) {
 
         if(nome == null) {
-            throw new IllegalArgumentException("Il nome dell'eroe non può essere null!");
+            throw new IllegalArgumentException("Il nome non può essere null!");
         }
         if(nome.isBlank()) { // Ritorna True se il nome contiene solo spazi
-            throw new IllegalArgumentException("Il nome dell'eroe non può essere vuoto!");
+            throw new IllegalArgumentException("Il nome non può essere vuoto!");
         }
         if (!nome.matches("[a-zA-ZÀ-ÿ\\s]+")) {
             throw new IllegalArgumentException("Il nome può contenere solo lettere e spazi!");
         }
 
-        if(livello == null) {
-            throw new IllegalArgumentException("Il livello non può essere null!");
-        }
-
-        if(attributi == null) {
-            throw new IllegalArgumentException("Gli attributi non possono essere null!");
-        }
-
         this.nome = nome;
-        this.livello = livello;
-        this.attributi = attributi;
     }
 
     //Costruttore standard sfrutta il chaining dei costruttori
-    public Eroe(String nome) {
-        this(nome, new Livello(), new Attributi()); // <--- QUI: Chaining
+    public ClasseEsempio(String nome) {
+        this(nome); // <--- QUI: Chaining
     }
 ```
 
