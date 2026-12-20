@@ -90,11 +90,6 @@ La possibilità di raggruppare più test sullo stesso costruttore usando le anno
 ```
 Al posto di:
 ```java
-
- @Nested
-    @DisplayName("Test del costruttore")
-    class CostruttoreEroe {
-
         @Test
         @DisplayName("Se viene passato un nome con lettere accentate genera un'eccezione")
         public void creazioneEroeConNomeAccentato() {
@@ -131,8 +126,9 @@ Al posto di:
             assertThrows(IllegalArgumentException.class, () -> new EroeStub("   "));
         }
     }
-
 ```
+
+
 
 
 
