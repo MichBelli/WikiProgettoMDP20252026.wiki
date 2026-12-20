@@ -102,24 +102,6 @@ Al posto di:
         }
 
         @Test
-        @DisplayName("Se viene passato un livello null genera un'eccezione")
-        public void creazioneEroeConLivelloNull() {
-            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",null,attributi,risorse));
-        }
-
-        @Test
-        @DisplayName("Se vengono passati degli attributi null genera un'eccezione")
-        public void creazioneEroeConAttributiNull() {
-            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",livello,null,risorse));
-        }
-
-        @Test
-        @DisplayName("Se vengono passati delle risorse null genera un'eccezione")
-        public void creazioneEroeConRisorseNull() {
-            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",livello,attributi,null));
-        }
-
-        @Test
         @DisplayName("Se viene passato un nome con lettere accentate genera un'eccezione")
         public void creazioneEroeConNomeAccentato() {
             assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giòcatore"));
