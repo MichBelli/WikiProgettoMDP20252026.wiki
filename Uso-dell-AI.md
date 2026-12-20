@@ -125,7 +125,6 @@ Al posto di:
         public void creazioneEroeConNomeSoloSpazi() {
             assertThrows(IllegalArgumentException.class, () -> new EroeStub("   "));
         }
-    }
 ```
 
 
