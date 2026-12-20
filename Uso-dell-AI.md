@@ -96,12 +96,6 @@ Al posto di:
     class CostruttoreEroe {
 
         @Test
-        @DisplayName("Se viene passato un nome null genera un'eccezione")
-        public void creazioneEroeConNomeNull() {
-            assertThrows(IllegalArgumentException.class, () -> new EroeStub(null));
-        }
-
-        @Test
         @DisplayName("Se viene passato un nome con lettere accentate genera un'eccezione")
         public void creazioneEroeConNomeAccentato() {
             assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giòcatore"));
