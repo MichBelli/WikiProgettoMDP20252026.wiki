@@ -65,4 +65,8 @@ Attenzione ai commit già pushati: proprio perché sostituisce B con B' (due has
 ### git push --force-with-lease 
 Il comando *`git push --force-with-lease`* è la versione sicura di git push --force: sovrascrive la cronologia del branch remoto, ma solo se nessuno ha modificato quel branch nel frattempo.
 
+### git pull --rebase origin main
+
+
+
 
