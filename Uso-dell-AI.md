@@ -88,6 +88,84 @@ La possibilità di raggruppare più test sullo stesso costruttore usando le anno
             assertThrows(IllegalArgumentException.class, () -> new EroeStub(nomeNonValido));
         }
 ```
+Al posto di:
+```java
+
+ @Nested
+    @DisplayName("Test del costruttore")
+    class CostruttoreEroe {
+
+        @Test
+        @DisplayName("Se viene passato un nome null genera un'eccezione")
+        public void creazioneEroeConNomeNull() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub(null));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un livello null genera un'eccezione")
+        public void creazioneEroeConLivelloNull() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",null,attributi,risorse));
+        }
+
+        @Test
+        @DisplayName("Se vengono passati degli attributi null genera un'eccezione")
+        public void creazioneEroeConAttributiNull() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",livello,null,risorse));
+        }
+
+        @Test
+        @DisplayName("Se vengono passati delle risorse null genera un'eccezione")
+        public void creazioneEroeConRisorseNull() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giocatore",livello,attributi,null));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome con lettere accentate genera un'eccezione")
+        public void creazioneEroeConNomeAccentato() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Giòcatore"));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome che inizia con un numero genera un'eccezione")
+        public void creazioneEroeConNomeNumeroIniziale() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("8iocatore"));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome che contiene spazi genera un'eccezione")
+        public void creazioneEroeConNomeContenenteSpazi() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Gioca Tore"));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome con caratteri speciali genera un'eccezione")
+        public void creazioneEroeConNomeCaratteriSpeciali() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("Gioc@tore"));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome con stringa vuota genera un'eccezione")
+        public void creazioneEroeConNomeStringaVuota() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub(""));
+        }
+
+        @Test
+        @DisplayName("Se viene passato un nome con solo spazi genera un'eccezione")
+        public void creazioneEroeConNomeSoloSpazi() {
+            assertThrows(IllegalArgumentException.class, () -> new EroeStub("   "));
+        }
+    }
+
+```
+
+
+
+
+
+
+
+
+
 
 
 
