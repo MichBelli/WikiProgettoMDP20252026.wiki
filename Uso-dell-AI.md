@@ -11,7 +11,7 @@ Ogni utilizzo dell'AI è stato utilizzato solamente come supporto e non come sos
 
 # Concetti appresi:
 * Chaining dei costruttori;
-* Alcune annotations e concetti di test per JUnit;
+* Alcuni concetti per i test JUnit;
 * Alcuni comandi git utilizzati.
 
 ## Chaining dei costruttori
@@ -45,6 +45,40 @@ Possiamo vedere dal seguente esempio come il secondo costruttore richiama il pri
 
 
 ## Annotations utili per JUnit
+
+L'utilizzo di una classe "Stub" ovvero segnaposto per testare i metodi di una classe astratta.
+
+```java
+class EroeTest {
+
+    private Eroe eroeTest;
+    private Livello livello;
+    private Attributi attributi;
+    private Risorse risorse;
+
+    // Sottoclasse minima solo per testare il contratto di Eroe
+    private static class EroeStub extends Eroe {
+        EroeStub(String nome) {
+            super(nome);
+        }
+
+        EroeStub(String nome, Livello livello, Attributi attributi, Risorse risorse) {
+            super(nome, livello, attributi, risorse);
+        }
+
+        @Override
+        public int attacca(){return 0;};
+
+        @Override
+        public int bloccaAttacco(){return 0;};
+
+        @Override
+        public int riposa(){return 0;};
+    }
+```
+
+
+La possibilità di raggruppare più test sullo stesso costruttore usando le annotations @ParameterizedTest e @ValueSource.
 
 ```java
         @ParameterizedTest
