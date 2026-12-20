@@ -20,7 +20,7 @@ Possiamo vedere dal seguente esempio come il secondo costruttore richiama il pri
 
 ```java
     //Costruttore usato per creare l'istanza di test
-    public ClasseEsempio(String nome) {
+    public ClasseEsempio(String nome, int id) {
 
         if(nome == null) {
             throw new IllegalArgumentException("Il nome non può essere null!");
@@ -33,11 +33,12 @@ Possiamo vedere dal seguente esempio come il secondo costruttore richiama il pri
         }
 
         this.nome = nome;
+        this.id = id;
     }
 
     //Costruttore standard sfrutta il chaining dei costruttori
     public ClasseEsempio(String nome) {
-        this(nome); // <--- QUI: Chaining
+        this(nome,1); // <--- QUI: Chaining
     }
 ```
 
