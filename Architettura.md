@@ -1,5 +1,3 @@
-# Architettura
-
 # Eroi
 Un Eroe è un giocatore e a seconda della classe si suddivide in:
 * Guerriero
