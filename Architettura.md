@@ -6,7 +6,7 @@ Un Eroe è un giocatore e a seconda della classe si suddivide in:
 
 Tutti gli eroi presentano inizialmente le seguenti caratteristiche in comune:
 Hanno 10 punti in tutti gli attributi (Forza, Destrezza, Costituzione, Intelligenza) e 10 punti in tutte le risorse (punti vita, punti stamina e punti mana).
-Inoltre hanno la possibilità di schivare un attacco al 10% e di infliggere un colpo critico (2x danno) del 5%.
+Inoltre hanno la possibilità di schivare un attacco al 10%.
 
 
 ## Guerriero
